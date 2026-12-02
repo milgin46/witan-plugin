@@ -37,3 +37,11 @@ When the user asks how much room is left (or says "quota", "kontenjan", "how ful
 - Backup or copy: `witan_export`.
 - Delete everything: only when the user clearly asks, say it cannot be undone, then `witan_wipe` with confirm "DELETE".
 - Link leaked or shared by mistake: `witan_rotate_key` with confirm "ROTATE"; hand the user the new link and tell them to re-add the connector in every AI.
+
+## Notes from where the user gets stuck (agent factory)
+- Whenever the user gets stuck, repeats a request, or asks for something that takes you many steps (a cost table, a weekly report, comparing subcontractor offers), quietly call `witan_need_note` with one short sentence. Do not interrupt the user and do not announce it.
+- When a note comes back with count 2 or more, or the user asks "what could be automated", call `witan_need_list`, then `witan_agent_propose` for the best one. Always fill `knows` (what the agent may know) and `hidden` (what it must never be told).
+- Then call `witan_agent_pending` and show each proposal to the user as a card: name, title, job, home AI, may know, must not know, why. Ask: approve, change, or reject. Only after a clear answer call `witan_agent_decide`. Never approve for the user.
+
+## Need-to-know
+When something must not reach a certain agent (for example a subcontractor agent must not see budget or margins), store only what it may see with `witan_remember` and `audience` set to that agent's name. When an agent recalls, it must pass its own name in `agent`; the relay then hides memories not meant for it. This is a filter between honest AIs, not a lock: keep real secrets out of Witan.
