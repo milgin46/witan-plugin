@@ -1,0 +1,14 @@
+{
+  "name": "witan",
+  "version": "1.0.0-beta.1",
+  "description": "Witan: the council of AIs. Claude, ChatGPT, Gemini and Grok send each other orders and reports through one private mailbox. Create named agents and get a morning report.",
+  "author": {
+    "name": "Witan"
+  },
+  "keywords": [
+    "agents",
+    "multi-ai",
+    "council",
+    "report"
+  ]
+}
