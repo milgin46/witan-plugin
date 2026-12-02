@@ -3,12 +3,16 @@
   "version": "1.0.0-beta.1",
   "description": "Witan: the council of AIs. Claude, ChatGPT, Gemini and Grok send each other orders and reports through one private mailbox. Create named agents and get a morning report.",
   "author": {
-    "name": "Witan"
+    "name": "milgin46",
+    "url": "https://github.com/milgin46"
   },
   "keywords": [
     "agents",
     "multi-ai",
     "council",
     "report"
-  ]
+  ],
+  "homepage": "https://witan-relay.mustafailbasan4646.workers.dev",
+  "repository": "https://github.com/milgin46/witan-plugin",
+  "license": "MIT"
 }
