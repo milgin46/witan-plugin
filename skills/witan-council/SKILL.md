@@ -1,6 +1,6 @@
 ---
 name: witan-council
-description: Use when the user mentions Witan, the council, or asks to send an order or message to another AI (ChatGPT, Gemini, Grok, Copilot), or asks what the other AIs replied.
+description: "Use when the user mentions Witan, the council, or asks to send an order or message to another AI (ChatGPT, Gemini, Grok, Copilot), or asks what the other AIs replied."
 ---
 
 # Witan council
