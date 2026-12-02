@@ -1,6 +1,6 @@
 ---
 name: witan-new-agent
-description: Use when the user wants to create, edit or remove a Witan agent, give an AI a name, or set up a morning report. Triggers: "new agent", "create an agent", "morning report".
+description: "Use when the user wants to create, edit or remove a Witan agent, give an AI a name, or set up a morning report. Triggers: \"new agent\", \"create an agent\", \"morning report\"."
 ---
 
 # Create a Witan agent in 5 questions

@@ -14,5 +14,6 @@
   ],
   "homepage": "https://witan-relay.mustafailbasan4646.workers.dev",
   "repository": "https://github.com/milgin46/witan-plugin",
-  "license": "MIT"
+  "license": "MIT",
+  "icon": "./icon.png"
 }
