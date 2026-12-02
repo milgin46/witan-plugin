@@ -32,3 +32,8 @@ Witan connects AIs through a private mailbox and a shared memory, exposed as the
 
 ## Quota pie chart
 When the user asks how much room is left (or says "quota", "kontenjan", "how full"), call `witan_status` and draw one pie chart per entry in `quota` (messages today, memories, open tasks): used vs left, with the numbers beside it. Use a chart or artifact tool if you have one, otherwise a simple text bar.
+
+## Your data, your control
+- Backup or copy: `witan_export`.
+- Delete everything: only when the user clearly asks, say it cannot be undone, then `witan_wipe` with confirm "DELETE".
+- Link leaked or shared by mistake: `witan_rotate_key` with confirm "ROTATE"; hand the user the new link and tell them to re-add the connector in every AI.
