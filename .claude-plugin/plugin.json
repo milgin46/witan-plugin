@@ -12,8 +12,12 @@
     "council",
     "report"
   ],
-  "homepage": "https://witan-relay.mustafailbasan4646.workers.dev",
+  "homepage": "https://witan-relay.witan.workers.dev",
   "repository": "https://github.com/milgin46/witan-plugin",
   "license": "MIT",
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://witan-relay.witan.workers.dev/privacy",
+  "termsOfServiceUrl": "https://witan-relay.witan.workers.dev/terms",
+  "supportUrl": "https://witan-relay.witan.workers.dev/support",
+  "documentationUrl": "https://github.com/milgin46/witan-plugin#readme"
 }
