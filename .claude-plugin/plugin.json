@@ -14,7 +14,7 @@
   ],
   "homepage": "https://witan-relay.witan.workers.dev",
   "repository": "https://github.com/milgin46/witan-plugin",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "icon": ".claude-plugin/icon.png",
   "privacyPolicyUrl": "https://witan-relay.witan.workers.dev/privacy",
   "termsOfServiceUrl": "https://witan-relay.witan.workers.dev/terms",
