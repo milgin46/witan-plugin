@@ -1,6 +1,6 @@
 ---
 name: witan-run
-description: "Use when the user says \"run <agent name>\", asks for the morning report, or when a scheduled Witan task fires. Plans orders, sends them, collects replies, writes the report."
+description: "Use when the user says \"run AGENT_NAME\", asks for the morning report, or when a scheduled Witan task fires. Plans orders, sends them, collects replies, writes the report."
 ---
 
 # Run a Witan agent
