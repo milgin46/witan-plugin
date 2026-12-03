@@ -1,0 +1,12 @@
+{
+  "name": "witan",
+  "owner": { "name": "milgin46", "url": "https://github.com/milgin46" },
+  "plugins": [
+    {
+      "name": "witan",
+      "source": "./",
+      "description": "Witan: the council of AIs. Claude, ChatGPT, Gemini and Grok send each other orders and reports through one private mailbox.",
+      "version": "1.0.0-beta.1"
+    }
+  ]
+}
